@@ -1,0 +1,20 @@
+.gradle/
+build/
+local.properties
+.idea/
+.DS_Store
+*.iml
+captures/
+.kotlin/
+
+# Signing keys and environment files
+*.jks
+*.keystore
+.env
+.env.*
+
+# Local working notes and agent files
+AGENTS.md
+CLAUDE.md
+.claude/
+/docs/

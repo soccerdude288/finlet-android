@@ -1,0 +1,5 @@
+# The bake, the encoder and the frame loop are tight loops that run the moment
+# the store opens; interpreted they are tens of times slower. Merged into the
+# app's own baseline profile by the Android Gradle plugin.
+HSPLapp/finlet/store3d/**;->**(**)**
+Lapp/finlet/store3d/**;
