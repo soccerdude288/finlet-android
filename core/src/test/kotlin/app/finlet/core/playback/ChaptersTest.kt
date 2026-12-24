@@ -25,6 +25,17 @@ class ChaptersTest {
     }
 
     @Test
+    fun blankNamesFallBackToo() {
+        val markers = Chapters.markers(
+            listOf(
+                ChapterInfo(name = " ", startPositionTicks = 0),
+                ChapterInfo(name = "Two", startPositionTicks = JellyfinTicks.ticks(50.0)),
+            )
+        )
+        assertEquals(listOf("Chapter 1", "Two"), markers.map { it.name })
+    }
+
+    @Test
     fun noOrSingleChapterYieldsNoMarkers() {
         assertEquals(emptyList<ChapterMarker>(), Chapters.markers(null))
         assertEquals(emptyList<ChapterMarker>(), Chapters.markers(emptyList()))
