@@ -36,7 +36,7 @@ object Chapters {
             .mapIndexed { offset, chapter ->
                 ChapterMarker(
                     index = offset,
-                    name = chapter.name?.takeIf { it.isNotEmpty() } ?: "Chapter ${offset + 1}",
+                    name = chapter.name?.takeIf { it.isNotBlank() } ?: "Chapter ${offset + 1}",
                     startSeconds = max(0.0, chapter.startSeconds),
                 )
             }
